@@ -1,0 +1,39 @@
+{
+    "name": "sabioweb/ocrtess-package",
+    "description": "یک پکیج PHP خالص برای یکپارچه‌سازی Tesseract OCR با پشتیبانی از زبان فارسی",
+    "type": "library",
+    "keywords": [
+        "ocr",
+        "tesseract",
+        "persian",
+        "farsi",
+        "text-recognition",
+        "image-to-text"
+    ],
+    "license": "GPL-3.0-or-later",
+    "authors": [
+        {
+            "name": "Sabioweb",
+            "email": "your-email@example.com"
+        }
+    ],
+    "require": {
+        "php": "^7.4|^8.0|^8.1|^8.2|^8.3"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5|^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sabioweb\\OcrTesseract\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Sabioweb\\OcrTesseract\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
+

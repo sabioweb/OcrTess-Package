@@ -1,0 +1,19 @@
+# همه چیز را ignore کن، به جز فایل‌های مشخص شده
+*
+
+# اما این فایل‌ها و پوشه‌ها را نگه دار
+!.gitignore
+!composer.json
+!README.md
+!LICENSE
+
+# پوشه src و تمام محتویات آن
+!/src/
+!/src/**/*
+
+# پوشه tessdata - فقط README.md
+!/tessdata/
+!/tessdata/README.md
+
+# فایل‌های tessdata را ignore کن
+/tessdata/*.traineddata
